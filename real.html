@@ -1,1 +1,668 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>BateríaTuCar | Recarga de Baterías a Domicilio en Soledad y Barranquilla</title>
+  <meta name="description" content="Recarga de baterías de carro a domicilio en Soledad, Barranquilla y ciudades principales. Revisión y servicio rápido. ¡Llegamos donde estés!">
+  <meta name="theme-color" content="#0f172a">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #0f172a;
+      --bg-card: #1e293b;
+      --bg-card-hover: #334155;
+      --primary: #22c55e;
+      --primary-dark: #16a34a;
+      --primary-glow: rgba(34, 197, 94, 0.25);
+      --accent: #38bdf8;
+      --text: #f8fafc;
+      --text-muted: #94a3b8;
+      --border: #334155;
+      --danger: #ef4444;
+      --radius: 16px;
+      --radius-sm: 12px;
+    }
 
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.5;
+      min-height: 100vh;
+      overflow-x: hidden;
+    }
+
+    /* ========== HEADER ========== */
+    .header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(15, 23, 42, 0.92);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border);
+      padding: 0.85rem 1.25rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 0.6rem;
+      text-decoration: none;
+      color: var(--text);
+    }
+
+    .logo-icon {
+      width: 38px;
+      height: 38px;
+      background: linear-gradient(135deg, var(--primary), #4ade80);
+      border-radius: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.25rem;
+      box-shadow: 0 0 20px var(--primary-glow);
+    }
+
+    .logo-text {
+      font-weight: 800;
+      font-size: 1.15rem;
+      letter-spacing: -0.03em;
+    }
+
+    .logo-text span {
+      color: var(--primary);
+    }
+
+    .header-whatsapp {
+      background: #25d366;
+      color: white;
+      border: none;
+      border-radius: 50px;
+      padding: 0.55rem 1rem;
+      font-weight: 600;
+      font-size: 0.85rem;
+      display: flex;
+      align-items: center;
+      gap: 0.4rem;
+      cursor: pointer;
+      text-decoration: none;
+      transition: transform 0.15s, box-shadow 0.15s;
+    }
+
+    .header-whatsapp:active {
+      transform: scale(0.96);
+    }
+
+    /* ========== HERO ========== */
+    .hero {
+      padding: 2.5rem 1.25rem 2rem;
+      text-align: center;
+      position: relative;
+    }
+
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      background: rgba(34, 197, 94, 0.15);
+      color: var(--primary);
+      font-size: 0.8rem;
+      font-weight: 600;
+      padding: 0.4rem 0.9rem;
+      border-radius: 50px;
+      margin-bottom: 1.25rem;
+      border: 1px solid rgba(34, 197, 94, 0.3);
+    }
+
+    .hero h1 {
+      font-size: 1.9rem;
+      font-weight: 800;
+      line-height: 1.2;
+      letter-spacing: -0.03em;
+      margin-bottom: 0.85rem;
+    }
+
+    .hero h1 span {
+      color: var(--primary);
+    }
+
+    .hero-sub {
+      color: var(--text-muted);
+      font-size: 1rem;
+      max-width: 340px;
+      margin: 0 auto 1.75rem;
+    }
+
+    .cta-main {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.6rem;
+      background: linear-gradient(135deg, var(--primary), var(--primary-dark));
+      color: #052e16;
+      font-weight: 700;
+      font-size: 1.05rem;
+      padding: 1rem 1.75rem;
+      border-radius: 50px;
+      text-decoration: none;
+      border: none;
+      cursor: pointer;
+      box-shadow: 0 8px 30px var(--primary-glow);
+      transition: transform 0.15s, box-shadow 0.15s;
+      width: 100%;
+      max-width: 320px;
+    }
+
+    .cta-main:active {
+      transform: scale(0.97);
+    }
+
+    .hero-stats {
+      display: flex;
+      justify-content: center;
+      gap: 1.5rem;
+      margin-top: 2rem;
+      flex-wrap: wrap;
+    }
+
+    .stat {
+      text-align: center;
+    }
+
+    .stat-value {
+      font-weight: 800;
+      font-size: 1.25rem;
+      color: var(--primary);
+    }
+
+    .stat-label {
+      font-size: 0.75rem;
+      color: var(--text-muted);
+      margin-top: 0.15rem;
+    }
+
+    /* ========== SECTIONS ========== */
+    .section {
+      padding: 2rem 1.25rem;
+    }
+
+    .section-title {
+      font-size: 1.35rem;
+      font-weight: 700;
+      margin-bottom: 0.4rem;
+      letter-spacing: -0.02em;
+    }
+
+    .section-sub {
+      color: var(--text-muted);
+      font-size: 0.9rem;
+      margin-bottom: 1.5rem;
+    }
+
+    /* ========== SERVICES ========== */
+    .services-grid {
+      display: grid;
+      gap: 1rem;
+    }
+
+    .service-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1.35rem;
+      display: flex;
+      gap: 1rem;
+      align-items: flex-start;
+      transition: background 0.2s, border-color 0.2s;
+    }
+
+    .service-card:active {
+      background: var(--bg-card-hover);
+    }
+
+    .service-icon {
+      width: 48px;
+      height: 48px;
+      border-radius: 14px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.5rem;
+      flex-shrink: 0;
+    }
+
+    .service-icon.green { background: rgba(34, 197, 94, 0.15); }
+    .service-icon.blue { background: rgba(56, 189, 248, 0.15); }
+    .service-icon.orange { background: rgba(251, 146, 60, 0.15); }
+
+    .service-content h3 {
+      font-size: 1.05rem;
+      font-weight: 700;
+      margin-bottom: 0.3rem;
+    }
+
+    .service-content p {
+      color: var(--text-muted);
+      font-size: 0.88rem;
+      line-height: 1.45;
+    }
+
+    /* ========== HOW IT WORKS ========== */
+    .steps {
+      display: grid;
+      gap: 1rem;
+    }
+
+    .step {
+      display: flex;
+      gap: 1rem;
+      align-items: flex-start;
+    }
+
+    .step-num {
+      width: 36px;
+      height: 36px;
+      background: var(--primary);
+      color: #052e16;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 800;
+      font-size: 0.95rem;
+      flex-shrink: 0;
+    }
+
+    .step-content h4 {
+      font-weight: 700;
+      font-size: 0.95rem;
+      margin-bottom: 0.2rem;
+    }
+
+    .step-content p {
+      color: var(--text-muted);
+      font-size: 0.85rem;
+    }
+
+    /* ========== COVERAGE ========== */
+    .coverage-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.6rem;
+    }
+
+    .tag {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      color: var(--text);
+      padding: 0.5rem 1rem;
+      border-radius: 50px;
+      font-size: 0.85rem;
+      font-weight: 500;
+    }
+
+    .tag.highlight {
+      background: rgba(34, 197, 94, 0.12);
+      border-color: rgba(34, 197, 94, 0.4);
+      color: var(--primary);
+    }
+
+    /* ========== BENEFITS ========== */
+    .benefits-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 0.85rem;
+    }
+
+    .benefit {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      padding: 1.1rem;
+      text-align: center;
+    }
+
+    .benefit-icon {
+      font-size: 1.5rem;
+      margin-bottom: 0.5rem;
+    }
+
+    .benefit h4 {
+      font-size: 0.9rem;
+      font-weight: 700;
+      margin-bottom: 0.25rem;
+    }
+
+    .benefit p {
+      font-size: 0.75rem;
+      color: var(--text-muted);
+    }
+
+    /* ========== FINAL CTA ========== */
+    .final-cta {
+      margin: 1rem 1.25rem 2rem;
+      background: linear-gradient(145deg, #1e293b, #0f172a);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 1.75rem 1.5rem;
+      text-align: center;
+    }
+
+    .final-cta h2 {
+      font-size: 1.3rem;
+      font-weight: 800;
+      margin-bottom: 0.5rem;
+    }
+
+    .final-cta p {
+      color: var(--text-muted);
+      font-size: 0.9rem;
+      margin-bottom: 1.25rem;
+    }
+
+    /* ========== FOOTER ========== */
+    .footer {
+      padding: 2rem 1.25rem 6rem;
+      border-top: 1px solid var(--border);
+      text-align: center;
+    }
+
+    .footer-links {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 1.25rem;
+      margin-bottom: 1.25rem;
+    }
+
+    .footer-links a {
+      color: var(--text-muted);
+      text-decoration: none;
+      font-size: 0.85rem;
+    }
+
+    .footer-links a:hover {
+      color: var(--primary);
+    }
+
+    .footer-copy {
+      color: var(--text-muted);
+      font-size: 0.8rem;
+    }
+
+    /* ========== FLOATING WHATSAPP ========== */
+    .float-wa {
+      position: fixed;
+      bottom: 1.5rem;
+      right: 1.25rem;
+      width: 58px;
+      height: 58px;
+      background: #25d366;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 6px 25px rgba(37, 211, 102, 0.45);
+      z-index: 99;
+      text-decoration: none;
+      transition: transform 0.15s;
+    }
+
+    .float-wa:active {
+      transform: scale(0.92);
+    }
+
+    .float-wa svg {
+      width: 30px;
+      height: 30px;
+      fill: white;
+    }
+
+    /* ========== BOTTOM BAR (APP FEEL) ========== */
+    .bottom-bar {
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      background: rgba(15, 23, 42, 0.95);
+      backdrop-filter: blur(12px);
+      border-top: 1px solid var(--border);
+      padding: 0.7rem 1.25rem calc(0.7rem + env(safe-area-inset-bottom));
+      display: flex;
+      gap: 0.75rem;
+      z-index: 90;
+    }
+
+    .bottom-bar .btn-secondary {
+      flex: 1;
+      background: var(--bg-card);
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 50px;
+      padding: 0.85rem;
+      font-weight: 600;
+      font-size: 0.9rem;
+      text-decoration: none;
+      text-align: center;
+    }
+
+    .bottom-bar .btn-primary {
+      flex: 1.4;
+      background: linear-gradient(135deg, var(--primary), var(--primary-dark));
+      color: #052e16;
+      border: none;
+      border-radius: 50px;
+      padding: 0.85rem;
+      font-weight: 700;
+      font-size: 0.9rem;
+      text-decoration: none;
+      text-align: center;
+      box-shadow: 0 4px 15px var(--primary-glow);
+    }
+
+    /* Desktop refinements */
+    @media (min-width: 640px) {
+      .hero h1 { font-size: 2.4rem; }
+      .services-grid { grid-template-columns: 1fr; max-width: 480px; margin: 0 auto; }
+      .benefits-grid { max-width: 480px; margin: 0 auto; }
+      .section, .hero { max-width: 520px; margin-left: auto; margin-right: auto; }
+      .final-cta { max-width: 480px; margin-left: auto; margin-right: auto; }
+      .bottom-bar { display: none; }
+      .float-wa { bottom: 2rem; right: 2rem; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header class="header">
+    <a href="#" class="logo">
+      <div class="logo-icon">🔋</div>
+      <div class="logo-text">Batería<span>TuCar</span></div>
+    </a>
+    <a href="https://wa.me/573000000000?text=Hola%2C%20necesito%20recarga%20de%20bater%C3%ADa" class="header-whatsapp" target="_blank" rel="noopener">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.435 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+      WhatsApp
+    </a>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-badge">
+      <span>⚡</span> Servicio a domicilio
+    </div>
+    <h1>Recarga tu batería<br><span>donde estés</span></h1>
+    <p class="hero-sub">Llegamos a Soledad, Barranquilla y ciudades principales. Rápido, seguro y sin que muevas el carro.</p>
+    <a href="https://wa.me/573000000000?text=Hola%2C%20necesito%20servicio%20de%20recarga%20de%20bater%C3%ADa" class="cta-main" target="_blank" rel="noopener">
+      Solicitar servicio ahora
+    </a>
+
+    <div class="hero-stats">
+      <div class="stat">
+        <div class="stat-value">30-60 min</div>
+        <div class="stat-label">Tiempo promedio</div>
+      </div>
+      <div class="stat">
+        <div class="stat-value">24/7</div>
+        <div class="stat-label">Disponibilidad*</div>
+      </div>
+      <div class="stat">
+        <div class="stat-value">+Ciudades</div>
+        <div class="stat-label">Cobertura</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICIOS -->
+  <section class="section">
+    <h2 class="section-title">Nuestros servicios</h2>
+    <p class="section-sub">Todo lo que necesitas para que tu carro vuelva a arrancar</p>
+
+    <div class="services-grid">
+      <div class="service-card">
+        <div class="service-icon green">🔋</div>
+        <div class="service-content">
+          <h3>Recarga de batería</h3>
+          <p>Recargamos tu batería en el lugar. Servicio profesional con equipo especializado.</p>
+        </div>
+      </div>
+
+      <div class="service-card">
+        <div class="service-icon blue">🔍</div>
+        <div class="service-content">
+          <h3>Revisión del sistema</h3>
+          <p>Diagnóstico básico de batería, alternador y conexiones para detectar fallas.</p>
+        </div>
+      </div>
+
+      <div class="service-card">
+        <div class="service-icon orange">📍</div>
+        <div class="service-content">
+          <h3>Domicilios</h3>
+          <p>Vamos hasta tu casa, trabajo o donde te hayas quedado. Sin mover el vehículo.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CÓMO FUNCIONA -->
+  <section class="section">
+    <h2 class="section-title">¿Cómo funciona?</h2>
+    <p class="section-sub">En 3 pasos simples</p>
+
+    <div class="steps">
+      <div class="step">
+        <div class="step-num">1</div>
+        <div class="step-content">
+          <h4>Escríbenos por WhatsApp</h4>
+          <p>Cuéntanos qué necesitas y dónde estás.</p>
+        </div>
+      </div>
+      <div class="step">
+        <div class="step-num">2</div>
+        <div class="step-content">
+          <h4>Confirmamos y salimos</h4>
+          <p>Te damos tiempo estimado y precio claro.</p>
+        </div>
+      </div>
+      <div class="step">
+        <div class="step-num">3</div>
+        <div class="step-content">
+          <h4>Llegamos y resolvemos</h4>
+          <p>Recargamos o revisamos y tu carro vuelve a funcionar.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- COBERTURA -->
+  <section class="section">
+    <h2 class="section-title">Zonas de cobertura</h2>
+    <p class="section-sub">Operamos principalmente en:</p>
+
+    <div class="coverage-tags">
+      <span class="tag highlight">Soledad</span>
+      <span class="tag highlight">Barranquilla</span>
+      <span class="tag">Puerto Colombia</span>
+      <span class="tag">Malambo</span>
+      <span class="tag">Galapa</span>
+      <span class="tag">Otras ciudades*</span>
+    </div>
+    <p style="font-size:0.8rem;color:var(--text-muted);margin-top:1rem;">*Consulta disponibilidad en tu zona por WhatsApp</p>
+  </section>
+
+  <!-- BENEFICIOS -->
+  <section class="section">
+    <h2 class="section-title">¿Por qué elegirnos?</h2>
+    <p class="section-sub">La forma más fácil de solucionar tu batería</p>
+
+    <div class="benefits-grid">
+      <div class="benefit">
+        <div class="benefit-icon">⚡</div>
+        <h4>Rápidos</h4>
+        <p>Llegamos en el menor tiempo posible</p>
+      </div>
+      <div class="benefit">
+        <div class="benefit-icon">🏠</div>
+        <h4>A domicilio</h4>
+        <p>No necesitas mover el carro</p>
+      </div>
+      <div class="benefit">
+        <div class="benefit-icon">💰</div>
+        <h4>Precio claro</h4>
+        <p>Te cotizamos antes de ir</p>
+      </div>
+      <div class="benefit">
+        <div class="benefit-icon">🛠️</div>
+        <h4>Profesionales</h4>
+        <p>Técnicos con experiencia</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FINAL CTA -->
+  <div class="final-cta">
+    <h2>¿Se te apagó el carro?</h2>
+    <p>No te quedes varado. Escríbenos ahora y te ayudamos.</p>
+    <a href="https://wa.me/573000000000?text=Hola%2C%20necesito%20ayuda%20con%20la%20bater%C3%ADa%20de%20mi%20carro" class="cta-main" target="_blank" rel="noopener" style="max-width:100%;">
+      💬 Pedir ayuda por WhatsApp
+    </a>
+  </div>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-links">
+      <a href="politica-privacidad.html">Privacidad</a>
+      <a href="terminos-condiciones.html">Términos</a>
+      <a href="aviso-cookies.html">Cookies</a>
+    </div>
+    <p class="footer-copy">© 2026 BateríaTuCar · Soledad, Barranquilla y ciudades principales</p>
+  </footer>
+
+  <!-- FLOATING WHATSAPP -->
+  <a href="https://wa.me/573000000000?text=Hola%2C%20necesito%20recarga%20de%20bater%C3%ADa" class="float-wa" target="_blank" rel="noopener" aria-label="WhatsApp">
+    <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.435 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+  </a>
+
+  <!-- BOTTOM APP BAR (mobile) -->
+  <div class="bottom-bar">
+    <a href="https://wa.me/573000000000?text=Hola%2C%20quiero%20cotizar" class="btn-secondary" target="_blank" rel="noopener">Cotizar</a>
+    <a href="https://wa.me/573000000000?text=Hola%2C%20necesito%20servicio%20ya" class="btn-primary" target="_blank" rel="noopener">Pedir servicio</a>
+  </div>
+
+</body>
+</html>
