@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Términos y Condiciones | BateríaTuCar</title>
+  <meta name="description" content="Términos y Condiciones de uso de los servicios de BateríaTuCar - Recarga, revisión y domicilios en Soledad, Barranquilla y ciudades principales.">
+  <style>
+    :root {
+      --primary: #1a56db;
+      --primary-dark: #1e40af;
+      --text: #1f2937;
+      --text-light: #4b5563;
+      --bg: #f8fafc;
+      --card: #ffffff;
+      --border: #e5e7eb;
+    }
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+      line-height: 1.7;
+      color: var(--text);
+      background: var(--bg);
+    }
+    .header {
+      background: linear-gradient(135deg, #1e3a8a, #1a56db);
+      color: white;
+      padding: 1.5rem 1rem;
+      text-align: center;
+    }
+    .header h1 { font-size: 1.5rem; font-weight: 700; margin-bottom: 0.25rem; }
+    .header p { opacity: 0.9; font-size: 0.95rem; }
+    .nav {
+      background: white;
+      border-bottom: 1px solid var(--border);
+      padding: 0.75rem 1rem;
+      display: flex;
+      justify-content: center;
+      gap: 1.5rem;
+      flex-wrap: wrap;
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+    .nav a {
+      color: var(--primary);
+      text-decoration: none;
+      font-weight: 500;
+      font-size: 0.9rem;
+    }
+    .nav a:hover { text-decoration: underline; }
+    .nav a.active { color: var(--primary-dark); font-weight: 700; }
+    .container {
+      max-width: 860px;
+      margin: 0 auto;
+      padding: 2rem 1.25rem 3rem;
+    }
+    .card {
+      background: var(--card);
+      border-radius: 12px;
+      padding: 2rem;
+      box-shadow: 0 1px 3px rgba(0,0,0,0.08);
+      border: 1px solid var(--border);
+    }
+    h2 {
+      color: var(--primary-dark);
+      font-size: 1.35rem;
+      margin: 2rem 0 0.75rem;
+      padding-bottom: 0.4rem;
+      border-bottom: 2px solid #dbeafe;
+    }
+    h2:first-of-type { margin-top: 0; }
+    h3 { font-size: 1.1rem; margin: 1.25rem 0 0.5rem; color: #1e40af; }
+    p, li { margin-bottom: 0.75rem; color: var(--text-light); }
+    ul, ol { padding-left: 1.4rem; margin-bottom: 1rem; }
+    li { margin-bottom: 0.4rem; }
+    .highlight {
+      background: #eff6ff;
+      border-left: 4px solid var(--primary);
+      padding: 1rem 1.25rem;
+      margin: 1.5rem 0;
+      border-radius: 0 8px 8px 0;
+    }
+    .warning {
+      background: #fef3c7;
+      border-left: 4px solid #d97706;
+      padding: 1rem 1.25rem;
+      margin: 1.5rem 0;
+      border-radius: 0 8px 8px 0;
+    }
+    .footer {
+      text-align: center;
+      padding: 1.5rem;
+      font-size: 0.85rem;
+      color: #6b7280;
+      border-top: 1px solid var(--border);
+      margin-top: 2rem;
+    }
+    .update { font-size: 0.9rem; color: #6b7280; margin-bottom: 1.5rem; }
+    strong { color: var(--text); }
+    @media (max-width: 600px) {
+      .card { padding: 1.25rem; }
+      .header h1 { font-size: 1.25rem; }
+    }
+  </style>
+</head>
+<body>
+  <header class="header">
+    <h1>Términos y Condiciones</h1>
+    <p>BateríaTuCar</p>
+  </header>
+
+  <nav class="nav">
+    <a href="politica-privacidad.html">Privacidad</a>
+    <a href="terminos-condiciones.html" class="active">Términos</a>
+    <a href="aviso-cookies.html">Cookies</a>
+  </nav>
+
+  <div class="container">
+    <div class="card">
+      <p class="update"><strong>Última actualización:</strong> 13 de diciembre de 2026</p>
+
+      <div class="highlight">
+        <p style="margin:0">Al solicitar o utilizar los servicios de <strong>BateríaTuCar</strong> (recarga de baterías, revisión y domicilios en Soledad, Barranquilla y ciudades principales), usted acepta estos Términos y Condiciones en su totalidad.</p>
+      </div>
+
+      <h2>1. Identificación del prestador</h2>
+      <p><strong>BateríaTuCar</strong> ofrece servicios de recarga de baterías para vehículos, revisión básica del sistema eléctrico/batería y atención a domicilio en Soledad (Atlántico), Barranquilla y otras ciudades principales donde operamos.</p>
+      <p>Contacto: <strong>contacto@bateriatucar.com</strong> – WhatsApp: <strong>+57 300 000 0000</strong>.</p>
+
+      <h2>2. Descripción de los servicios</h2>
+      <ul>
+        <li><strong>Recarga de baterías:</strong> servicio de recarga profesional de baterías de vehículos automotores.</li>
+        <li><strong>Revisión:</strong> diagnóstico básico del estado de la batería y componentes relacionados (alternador, conexiones, etc.), según disponibilidad.</li>
+        <li><strong>Domicilios:</strong> atención en el lugar indicado por el cliente dentro de la zona de cobertura (Soledad, Barranquilla y ciudades principales).</li>
+      </ul>
+      <p>Los servicios se prestan de manera presencial. Los tiempos de llegada dependen de la demanda, tráfico y disponibilidad de técnicos.</p>
+
+      <h2>3. Solicitud y confirmación del servicio</h2>
+      <p>El cliente debe suministrar información veraz y completa: nombre, teléfono, dirección exacta, datos del vehículo y descripción del problema. La solicitud se confirma por WhatsApp, llamada o los canales habilitados.</p>
+      <p>Nos reservamos el derecho de rechazar o cancelar un servicio cuando:</p>
+      <ul>
+        <li>La información suministrada sea falsa o incompleta.</li>
+        <li>El lugar esté fuera de la zona de cobertura o presente riesgos de seguridad.</li>
+        <li>Exista fuerza mayor, caso fortuito o imposibilidad técnica.</li>
+      </ul>
+
+      <h2>4. Precios y forma de pago</h2>
+      <p>Los precios se informan al cliente antes de iniciar el servicio (vía WhatsApp o verbalmente). Pueden variar según:</p>
+      <ul>
+        <li>Tipo y estado de la batería.</li>
+        <li>Distancia / zona de domicilio.</li>
+        <li>Horario (día, noche, festivos).</li>
+        <li>Servicios adicionales de revisión o diagnóstico.</li>
+      </ul>
+      <p>El pago se realiza de forma preferente al finalizar el servicio, según los medios disponibles (efectivo, transferencia, Nequi, etc.). Una vez prestado el servicio, no se aceptan cancelaciones ni devoluciones salvo por falla imputable a la Empresa.</p>
+
+      <h2>5. Obligaciones del cliente</h2>
+      <ul>
+        <li>Proporcionar datos correctos y un lugar de atención accesible y seguro.</li>
+        <li>Estar presente o designar a una persona responsable en el lugar y hora acordados.</li>
+        <li>Informar cualquier condición especial del vehículo (modificaciones, alarmas, etc.).</li>
+        <li>Permitir el acceso necesario al vehículo para realizar el trabajo.</li>
+      </ul>
+
+      <h2>6. Limitación de responsabilidad</h2>
+      <div class="warning">
+        <p style="margin:0"><strong>Importante:</strong> La recarga de una batería no garantiza que el vehículo no presente fallas posteriores derivadas de: batería en mal estado irreversible, problemas del alternador, cortocircuitos, uso indebido, o desgaste natural de otros componentes eléctricos.</p>
+      </div>
+      <p>La Empresa no se hace responsable por:</p>
+      <ul>
+        <li>Daños preexistentes en la batería, sistema eléctrico o vehículo.</li>
+        <li>Pérdidas económicas, lucro cesante o daños indirectos.</li>
+        <li>Retrasos causados por tráfico, clima, fuerza mayor o información incorrecta del cliente.</li>
+        <li>Resultados de revisiones básicas que no constituyen un diagnóstico completo de taller especializado.</li>
+      </ul>
+      <p>La garantía del servicio de recarga, cuando aplique, se limitará a lo expresamente informado al cliente en el momento del servicio.</p>
+
+      <h2>7. Cancelaciones y no-shows</h2>
+      <p>Si el cliente cancela con poca antelación o no se presenta en el lugar acordado sin aviso, la Empresa podrá cobrar un valor por desplazamiento (cuando se haya generado el traslado del técnico). Este valor se informará previamente cuando corresponda.</p>
+
+      <h2>8. Propiedad intelectual</h2>
+      <p>Todo el contenido de este sitio web (textos, diseño, logos, etc.) es propiedad de BateríaTuCar o se utiliza con autorización. Queda prohibida su reproducción total o parcial sin autorización previa.</p>
+
+      <h2>9. Protección de datos</h2>
+      <p>El tratamiento de los datos personales se rige por nuestra <a href="politica-privacidad.html" style="color:#1a56db">Política de Privacidad</a>, la cual forma parte integral de estos Términos.</p>
+
+      <h2>10. Legislación aplicable y jurisdicción</h2>
+      <p>Estos Términos se rigen por las leyes de la República de Colombia. Cualquier controversia se someterá a los jueces y tribunales competentes de Barranquilla / Soledad (Atlántico), sin perjuicio de los derechos del consumidor previstos en la Ley 1480 de 2011 (Estatuto del Consumidor).</p>
+
+      <h2>11. Modificaciones</h2>
+      <p>La Empresa podrá modificar estos Términos en cualquier momento. Las versiones actualizadas se publicarán en este sitio con la fecha correspondiente. El uso continuado de los servicios implica la aceptación de los cambios.</p>
+
+      <h2>12. Contacto</h2>
+      <p>Para consultas sobre estos Términos y Condiciones:</p>
+      <ul>
+        <li><strong>Correo:</strong> contacto@bateriatucar.com</li>
+        <li><strong>WhatsApp:</strong> +57 300 000 0000</li>
+        <li><strong>Cobertura:</strong> Soledad, Barranquilla y ciudades principales</li>
+      </ul>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <p>© 2026 BateríaTuCar – Soledad, Barranquilla y ciudades principales.</p>
+    <p>Todos los derechos reservados.</p>
+  </footer>
+</body>
+</html>
