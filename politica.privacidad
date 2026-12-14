@@ -1,1 +1,196 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Política de Privacidad | BateríaTuCar</title>
+  <meta name="description" content="Política de Privacidad de BateríaTuCar - Protección de datos personales conforme a la Ley 1581 de 2012.">
+  <style>
+    :root {
+      --primary: #1a56db;
+      --primary-dark: #1e40af;
+      --text: #1f2937;
+      --text-light: #4b5563;
+      --bg: #f8fafc;
+      --card: #ffffff;
+      --border: #e5e7eb;
+    }
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+      line-height: 1.7;
+      color: var(--text);
+      background: var(--bg);
+    }
+    .header {
+      background: linear-gradient(135deg, #1e3a8a, #1a56db);
+      color: white;
+      padding: 1.5rem 1rem;
+      text-align: center;
+    }
+    .header h1 { font-size: 1.5rem; font-weight: 700; margin-bottom: 0.25rem; }
+    .header p { opacity: 0.9; font-size: 0.95rem; }
+    .nav {
+      background: white;
+      border-bottom: 1px solid var(--border);
+      padding: 0.75rem 1rem;
+      display: flex;
+      justify-content: center;
+      gap: 1.5rem;
+      flex-wrap: wrap;
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+    .nav a {
+      color: var(--primary);
+      text-decoration: none;
+      font-weight: 500;
+      font-size: 0.9rem;
+    }
+    .nav a:hover { text-decoration: underline; }
+    .nav a.active { color: var(--primary-dark); font-weight: 700; }
+    .container {
+      max-width: 860px;
+      margin: 0 auto;
+      padding: 2rem 1.25rem 3rem;
+    }
+    .card {
+      background: var(--card);
+      border-radius: 12px;
+      padding: 2rem;
+      box-shadow: 0 1px 3px rgba(0,0,0,0.08);
+      border: 1px solid var(--border);
+    }
+    h2 {
+      color: var(--primary-dark);
+      font-size: 1.35rem;
+      margin: 2rem 0 0.75rem;
+      padding-bottom: 0.4rem;
+      border-bottom: 2px solid #dbeafe;
+    }
+    h2:first-of-type { margin-top: 0; }
+    h3 { font-size: 1.1rem; margin: 1.25rem 0 0.5rem; color: #1e40af; }
+    p, li { margin-bottom: 0.75rem; color: var(--text-light); }
+    ul, ol { padding-left: 1.4rem; margin-bottom: 1rem; }
+    li { margin-bottom: 0.4rem; }
+    .highlight {
+      background: #eff6ff;
+      border-left: 4px solid var(--primary);
+      padding: 1rem 1.25rem;
+      margin: 1.5rem 0;
+      border-radius: 0 8px 8px 0;
+    }
+    .footer {
+      text-align: center;
+      padding: 1.5rem;
+      font-size: 0.85rem;
+      color: #6b7280;
+      border-top: 1px solid var(--border);
+      margin-top: 2rem;
+    }
+    .update { font-size: 0.9rem; color: #6b7280; margin-bottom: 1.5rem; }
+    strong { color: var(--text); }
+    @media (max-width: 600px) {
+      .card { padding: 1.25rem; }
+      .header h1 { font-size: 1.25rem; }
+    }
+  </style>
+</head>
+<body>
+  <header class="header">
+    <h1>Política de Privacidad</h1>
+    <p>BateríaTuCar</p>
+  </header>
 
+  <nav class="nav">
+    <a href="politica-privacidad.html" class="active">Privacidad</a>
+    <a href="terminos-condiciones.html">Términos</a>
+    <a href="aviso-cookies.html">Cookies</a>
+  </nav>
+
+  <div class="container">
+    <div class="card">
+      <p class="update"><strong>Última actualización:</strong> 13 de diciembre de 2026</p>
+
+      <div class="highlight">
+        <p style="margin:0"><strong>Responsable del Tratamiento:</strong> BateríaTuCar (en adelante “la Empresa”), con domicilio en Soledad, Atlántico, Colombia. Contacto: <strong>contacto@bateriatucar.com</strong> – WhatsApp: <strong>+57 300 000 0000</strong>.</p>
+      </div>
+
+      <h2>1. Objeto</h2>
+      <p>La presente Política de Privacidad regula el tratamiento de los datos personales que usted nos suministra al solicitar servicios de recarga de baterías de vehículo, revisión técnica, domicilios o al utilizar nuestro sitio web o canales de contacto (WhatsApp, teléfono, formularios).</p>
+      <p>Nos regimos por la <strong>Ley 1581 de 2012</strong>, el Decreto 1377 de 2013 y demás normas colombianas aplicables en materia de protección de datos personales.</p>
+
+      <h2>2. Datos que recolectamos</h2>
+      <p>Podemos recolectar y tratar las siguientes categorías de datos:</p>
+      <ul>
+        <li><strong>Datos de identificación:</strong> nombre completo, número de cédula o NIT.</li>
+        <li><strong>Datos de contacto:</strong> número de teléfono/celular, correo electrónico, dirección de domicilio o lugar de prestación del servicio.</li>
+        <li><strong>Datos del vehículo:</strong> marca, modelo, placa, tipo de batería y estado general (cuando se reporta para el servicio).</li>
+        <li><strong>Datos de ubicación:</strong> dirección exacta para el servicio a domicilio en Soledad, Barranquilla y ciudades principales donde operamos.</li>
+        <li><strong>Datos de navegación:</strong> dirección IP, tipo de dispositivo, navegador y cookies (ver Política de Cookies).</li>
+      </ul>
+
+      <h2>3. Finalidades del tratamiento</h2>
+      <p>Utilizamos sus datos para las siguientes finalidades:</p>
+      <ol>
+        <li>Gestionar y ejecutar la solicitud de recarga de batería, revisión o servicio a domicilio.</li>
+        <li>Contactarlo para confirmar la cita, ubicación, tiempos de llegada y estado del servicio.</li>
+        <li>Facturación, cobro y emisión de comprobantes cuando corresponda.</li>
+        <li>Atención de PQR (peticiones, quejas y reclamos).</li>
+        <li>Mejora de nuestros servicios y análisis de calidad.</li>
+        <li>Envío de información comercial o promocional sobre nuestros servicios (solo si usted ha otorgado su consentimiento previo).</li>
+        <li>Cumplimiento de obligaciones legales y requerimientos de autoridades.</li>
+      </ol>
+
+      <h2>4. Tratamiento y seguridad</h2>
+      <p>La Empresa adopta medidas técnicas, humanas y administrativas razonables para proteger sus datos personales contra pérdida, acceso no autorizado, uso indebido o alteración. Los datos se almacenan en sistemas con acceso restringido y se conservan únicamente durante el tiempo necesario para cumplir las finalidades indicadas o las obligaciones legales.</p>
+
+      <h2>5. Derechos del Titular (ARCO y demás)</h2>
+      <p>Usted tiene derecho a:</p>
+      <ul>
+        <li><strong>Acceder</strong> a sus datos personales que tratamos.</li>
+        <li><strong>Conocer, actualizar y rectificar</strong> sus datos cuando sean inexactos, incompletos o desactualizados.</li>
+        <li><strong>Solicitar prueba</strong> de la autorización otorgada.</li>
+        <li><strong>Ser informado</strong> sobre el uso que se ha dado a sus datos.</li>
+        <li><strong>Revocar</strong> la autorización y/o solicitar la supresión de los datos cuando no exista deber legal o contractual de conservarlos.</li>
+        <li><strong>Presentar quejas</strong> ante la Superintendencia de Industria y Comercio (SIC) por infracciones a la normativa de protección de datos.</li>
+      </ul>
+
+      <h3>Cómo ejercer sus derechos</h3>
+      <p>Envíe su solicitud al correo <strong>contacto@bateriatucar.com</strong> o al WhatsApp indicado, indicando:</p>
+      <ul>
+        <li>Nombre completo y número de identificación.</li>
+        <li>Descripción clara de la solicitud (acceso, rectificación, eliminación, etc.).</li>
+        <li>Datos de contacto para responderle.</li>
+      </ul>
+      <p>Responderemos en los términos establecidos por la ley (máximo 10 días hábiles para consultas y 15 días hábiles para reclamos, prorrogables según la normativa).</p>
+
+      <h2>6. Autorización</h2>
+      <p>Al solicitar un servicio, diligenciar un formulario o contactarnos, usted declara haber leído esta Política y autoriza el tratamiento de sus datos personales para las finalidades aquí descritas. En el caso de envío de información comercial, solicitaremos su consentimiento de forma expresa e informada.</p>
+
+      <h2>7. Transferencia y transmisión de datos</h2>
+      <p>No vendemos ni alquilamos sus datos personales. Podremos compartir información con proveedores de servicios tecnológicos o de mensajería (por ejemplo, plataformas de WhatsApp Business o sistemas de facturación) únicamente para la correcta prestación del servicio, bajo acuerdos de confidencialidad. Cualquier transferencia internacional se realizará conforme a la normativa colombiana vigente.</p>
+
+      <h2>8. Menores de edad</h2>
+      <p>Nuestros servicios están dirigidos a personas mayores de edad. No recolectamos deliberadamente datos de menores de 18 años. Si detectamos que se han suministrado datos de un menor sin la debida autorización, procederemos a eliminarlos.</p>
+
+      <h2>9. Modificaciones</h2>
+      <p>Nos reservamos el derecho de modificar esta Política de Privacidad en cualquier momento. La versión actualizada se publicará en este sitio web con la fecha de la última actualización. Le recomendamos revisarla periódicamente.</p>
+
+      <h2>10. Contacto</h2>
+      <p>Para cualquier duda sobre esta Política o el tratamiento de sus datos:</p>
+      <ul>
+        <li><strong>Correo:</strong> contacto@bateriatucar.com</li>
+        <li><strong>WhatsApp:</strong> +57 300 000 0000</li>
+        <li><strong>Ciudad de operación principal:</strong> Soledad y Barranquilla, Atlántico – Cobertura en ciudades principales</li>
+      </ul>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <p>© 2026 BateríaTuCar – Soledad, Barranquilla y ciudades principales.</p>
+    <p>Todos los derechos reservados.</p>
+  </footer>
+</body>
+</html>
